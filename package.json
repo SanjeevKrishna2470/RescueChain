@@ -1,0 +1,41 @@
+{
+  "name": "rescue-chain-desktop",
+  "version": "1.0.0",
+  "description": "Rescue-Chain — Offline-First Firefighter Command & Incident Management Desktop Application (Person A)",
+  "main": "dist-electron/main.cjs",
+  "author": "Rescue-Chain Team (Person A)",
+  "license": "MIT",
+  "scripts": {
+    "dev:vite": "vite",
+    "build:electron": "node scripts/build-electron.mjs",
+    "dev": "concurrently -k \"npm run dev:vite\" \"wait-on http://localhost:5173 && npm run build:electron && electron .\"",
+    "build": "vite build && npm run build:electron",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dist:dir": "npm run build && electron-builder --win dir",
+    "dist": "npm run build && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.1",
+    "@fontsource/jetbrains-mono": "^5.1.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8",
+    "wait-on": "^8.0.1"
+  }
+}

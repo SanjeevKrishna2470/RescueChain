@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs (exceeds GitHub 100MB file limit)
+dist/
+dist-electron/
+release/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local Electron runtime state / env
+.env
+.env.local

@@ -1,0 +1,22 @@
+appId: com.rescuechain.desktop
+productName: Rescue-Chain Command
+copyright: Copyright © 2026 Rescue-Chain Team
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+asar: true
+win:
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Rescue-Chain-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true

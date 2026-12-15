@@ -1,0 +1,250 @@
+{
+  "building": {
+    "id": "BLD-SECTOR-7",
+    "name": "Sector 7 Industrial Complex",
+    "originNote": "X=East (0..36m), Y=Elevation Up (0..7.2m), Z=South (0..24m)",
+    "floors": [
+      {
+        "id": "F1",
+        "name": "Floor 1 — Ground Level",
+        "level": 1,
+        "elevationMeters": 0,
+        "heightMeters": 3.6,
+        "widthMeters": 36,
+        "depthMeters": 24,
+        "rooms": [
+          {
+            "id": "R-F1-LOBBY",
+            "name": "Main Entrance Lobby",
+            "floorId": "F1",
+            "kind": "exit",
+            "center": { "x": 4, "z": 18 },
+            "size": { "width": 6, "depth": 8 },
+            "entryNodeId": "R-F1-LOBBY"
+          },
+          {
+            "id": "R-F1-CONTROL",
+            "name": "Control Room",
+            "floorId": "F1",
+            "kind": "room",
+            "center": { "x": 14, "z": 18 },
+            "size": { "width": 8, "depth": 8 },
+            "entryNodeId": "R-F1-CONTROL"
+          },
+          {
+            "id": "R-F1-STORAGE",
+            "name": "Chemical Storage",
+            "floorId": "F1",
+            "kind": "utility",
+            "center": { "x": 24, "z": 18 },
+            "size": { "width": 8, "depth": 8 },
+            "entryNodeId": "R-F1-STORAGE"
+          },
+          {
+            "id": "R-F1-LAB",
+            "name": "Analytical Lab",
+            "floorId": "F1",
+            "kind": "room",
+            "center": { "x": 14, "z": 5 },
+            "size": { "width": 10, "depth": 6 },
+            "entryNodeId": "R-F1-LAB"
+          },
+          {
+            "id": "R-F1-EXIT-N",
+            "name": "North Emergency Exit",
+            "floorId": "F1",
+            "kind": "exit",
+            "center": { "x": 4, "z": 5 },
+            "size": { "width": 6, "depth": 6 },
+            "entryNodeId": "R-F1-EXIT-N"
+          },
+          {
+            "id": "R-F1-STAIR-E",
+            "name": "East Stairwell",
+            "floorId": "F1",
+            "kind": "stairwell",
+            "center": { "x": 32, "z": 12 },
+            "size": { "width": 6, "depth": 8 },
+            "entryNodeId": "R-F1-STAIR-E"
+          }
+        ],
+        "corridors": [
+          {
+            "id": "C-F1-MAIN",
+            "name": "F1 Main Corridor",
+            "floorId": "F1",
+            "start": { "x": 4, "z": 12 },
+            "end": { "x": 29, "z": 12 },
+            "widthMeters": 3.2
+          },
+          {
+            "id": "C-F1-NORTH",
+            "name": "F1 North Bypass",
+            "floorId": "F1",
+            "start": { "x": 4, "z": 8 },
+            "end": { "x": 28, "z": 8 },
+            "widthMeters": 2.6
+          },
+          {
+            "id": "C-F1-WEST-LINK",
+            "name": "F1 West Cross-Link",
+            "floorId": "F1",
+            "start": { "x": 4, "z": 8 },
+            "end": { "x": 4, "z": 12 },
+            "widthMeters": 2.6
+          },
+          {
+            "id": "C-F1-EAST-LINK",
+            "name": "F1 East Cross-Link",
+            "floorId": "F1",
+            "start": { "x": 28, "z": 8 },
+            "end": { "x": 28, "z": 12 },
+            "widthMeters": 2.6
+          }
+        ],
+        "walls": [
+          { "id": "W-F1-N", "floorId": "F1", "start": { "x": 0, "z": 0 }, "end": { "x": 36, "z": 0 }, "heightMeters": 3.5, "thicknessMeters": 0.25 },
+          { "id": "W-F1-S", "floorId": "F1", "start": { "x": 0, "z": 24 }, "end": { "x": 36, "z": 24 }, "heightMeters": 3.5, "thicknessMeters": 0.25 },
+          { "id": "W-F1-W", "floorId": "F1", "start": { "x": 0, "z": 0 }, "end": { "x": 0, "z": 24 }, "heightMeters": 3.5, "thicknessMeters": 0.25 },
+          { "id": "W-F1-E", "floorId": "F1", "start": { "x": 36, "z": 0 }, "end": { "x": 36, "z": 24 }, "heightMeters": 3.5, "thicknessMeters": 0.25 }
+        ],
+        "anchors": [
+          { "id": "ANC-F1-NW", "label": "Anchor F1-NW", "floorId": "F1", "x": 1, "y": 3.1, "z": 1 },
+          { "id": "ANC-F1-NE", "label": "Anchor F1-NE", "floorId": "F1", "x": 35, "y": 3.1, "z": 1 },
+          { "id": "ANC-F1-SW", "label": "Anchor F1-SW", "floorId": "F1", "x": 1, "y": 3.1, "z": 23 },
+          { "id": "ANC-F1-SE", "label": "Anchor F1-SE", "floorId": "F1", "x": 35, "y": 3.1, "z": 23 }
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Floor 2 — Operations Deck",
+        "level": 2,
+        "elevationMeters": 3.6,
+        "heightMeters": 3.6,
+        "widthMeters": 36,
+        "depthMeters": 24,
+        "rooms": [
+          {
+            "id": "R-F2-REFUGE",
+            "name": "West Refuge Bay",
+            "floorId": "F2",
+            "kind": "exit",
+            "center": { "x": 5, "z": 12 },
+            "size": { "width": 7, "depth": 10 },
+            "entryNodeId": "R-F2-REFUGE"
+          },
+          {
+            "id": "R-F2-SERVER",
+            "name": "Server Vault",
+            "floorId": "F2",
+            "kind": "utility",
+            "center": { "x": 15, "z": 18 },
+            "size": { "width": 9, "depth": 8 },
+            "entryNodeId": "R-F2-SERVER"
+          },
+          {
+            "id": "R-F2-OFFICE",
+            "name": "Operations Suite",
+            "floorId": "F2",
+            "kind": "room",
+            "center": { "x": 15, "z": 6 },
+            "size": { "width": 10, "depth": 7 },
+            "entryNodeId": "R-F2-OFFICE"
+          },
+          {
+            "id": "R-F2-MECH",
+            "name": "HVAC Mechanical",
+            "floorId": "F2",
+            "kind": "utility",
+            "center": { "x": 25, "z": 18 },
+            "size": { "width": 7, "depth": 8 },
+            "entryNodeId": "R-F2-MECH"
+          },
+          {
+            "id": "R-F2-STAIR-E",
+            "name": "East Stairwell (Upper)",
+            "floorId": "F2",
+            "kind": "stairwell",
+            "center": { "x": 32, "z": 12 },
+            "size": { "width": 6, "depth": 8 },
+            "entryNodeId": "R-F2-STAIR-E"
+          }
+        ],
+        "corridors": [
+          {
+            "id": "C-F2-MAIN",
+            "name": "F2 Spine Corridor",
+            "floorId": "F2",
+            "start": { "x": 9, "z": 12 },
+            "end": { "x": 29, "z": 12 },
+            "widthMeters": 3.0
+          }
+        ],
+        "walls": [
+          { "id": "W-F2-N", "floorId": "F2", "start": { "x": 0, "z": 0 }, "end": { "x": 36, "z": 0 }, "heightMeters": 3.4, "thicknessMeters": 0.25 },
+          { "id": "W-F2-S", "floorId": "F2", "start": { "x": 0, "z": 24 }, "end": { "x": 36, "z": 24 }, "heightMeters": 3.4, "thicknessMeters": 0.25 },
+          { "id": "W-F2-W", "floorId": "F2", "start": { "x": 0, "z": 0 }, "end": { "x": 0, "z": 24 }, "heightMeters": 3.4, "thicknessMeters": 0.25 },
+          { "id": "W-F2-E", "floorId": "F2", "start": { "x": 36, "z": 0 }, "end": { "x": 36, "z": 24 }, "heightMeters": 3.4, "thicknessMeters": 0.25 }
+        ],
+        "anchors": [
+          { "id": "ANC-F2-NW", "label": "Anchor F2-NW", "floorId": "F2", "x": 1, "y": 6.7, "z": 1 },
+          { "id": "ANC-F2-NE", "label": "Anchor F2-NE", "floorId": "F2", "x": 35, "y": 6.7, "z": 1 },
+          { "id": "ANC-F2-SW", "label": "Anchor F2-SW", "floorId": "F2", "x": 1, "y": 6.7, "z": 23 },
+          { "id": "ANC-F2-SE", "label": "Anchor F2-SE", "floorId": "F2", "x": 35, "y": 6.7, "z": 23 }
+        ]
+      }
+    ]
+  },
+  "graph": {
+    "buildingId": "BLD-SECTOR-7",
+    "nodes": [
+      { "id": "R-F1-LOBBY", "label": "Main Entrance Lobby (Exit)", "floorId": "F1", "kind": "exit", "x": 4, "y": 0, "z": 18 },
+      { "id": "R-F1-EXIT-N", "label": "North Emergency Exit", "floorId": "F1", "kind": "exit", "x": 4, "y": 0, "z": 5 },
+      { "id": "R-F1-CONTROL", "label": "Control Room", "floorId": "F1", "kind": "room", "x": 14, "y": 0, "z": 18 },
+      { "id": "R-F1-STORAGE", "label": "Chemical Storage", "floorId": "F1", "kind": "room", "x": 24, "y": 0, "z": 18 },
+      { "id": "R-F1-LAB", "label": "Analytical Lab", "floorId": "F1", "kind": "room", "x": 14, "y": 0, "z": 5 },
+      { "id": "R-F1-STAIR-E", "label": "East Stairwell (F1)", "floorId": "F1", "kind": "stairwell", "x": 32, "y": 0, "z": 12 },
+      { "id": "J-F1-W", "label": "F1 West Junction", "floorId": "F1", "kind": "corridor_junction", "x": 4, "y": 0, "z": 12 },
+      { "id": "J-F1-C", "label": "F1 Center Junction", "floorId": "F1", "kind": "corridor_junction", "x": 14, "y": 0, "z": 12 },
+      { "id": "J-F1-E", "label": "F1 East Junction", "floorId": "F1", "kind": "corridor_junction", "x": 24, "y": 0, "z": 12 },
+      { "id": "J-F1-EN", "label": "F1 East-North Junction", "floorId": "F1", "kind": "corridor_junction", "x": 28, "y": 0, "z": 8 },
+      { "id": "J-F1-WN", "label": "F1 West-North Junction", "floorId": "F1", "kind": "corridor_junction", "x": 4, "y": 0, "z": 8 },
+      { "id": "J-F1-CN", "label": "F1 Lab North Junction", "floorId": "F1", "kind": "corridor_junction", "x": 14, "y": 0, "z": 8 },
+
+      { "id": "R-F2-REFUGE", "label": "West Refuge Bay", "floorId": "F2", "kind": "exit", "x": 5, "y": 3.6, "z": 12 },
+      { "id": "R-F2-SERVER", "label": "Server Vault", "floorId": "F2", "kind": "room", "x": 15, "y": 3.6, "z": 18 },
+      { "id": "R-F2-OFFICE", "label": "Operations Suite", "floorId": "F2", "kind": "room", "x": 15, "y": 3.6, "z": 6 },
+      { "id": "R-F2-MECH", "label": "HVAC Mechanical", "floorId": "F2", "kind": "room", "x": 25, "y": 3.6, "z": 18 },
+      { "id": "R-F2-STAIR-E", "label": "East Stairwell (F2)", "floorId": "F2", "kind": "stairwell", "x": 32, "y": 3.6, "z": 12 },
+      { "id": "J-F2-W", "label": "F2 West Junction", "floorId": "F2", "kind": "corridor_junction", "x": 10, "y": 3.6, "z": 12 },
+      { "id": "J-F2-C", "label": "F2 Center Junction", "floorId": "F2", "kind": "corridor_junction", "x": 15, "y": 3.6, "z": 12 },
+      { "id": "J-F2-E", "label": "F2 East Junction", "floorId": "F2", "kind": "corridor_junction", "x": 25, "y": 3.6, "z": 12 }
+    ],
+    "edges": [
+      { "id": "E-F1-LOBBY-JW", "from": "R-F1-LOBBY", "to": "J-F1-W", "floorId": "F1", "corridorId": "C-F1-MAIN", "baseDistanceMeters": 6, "widthMeters": 3.2, "bidirectional": true },
+      { "id": "E-F1-JW-JC", "from": "J-F1-W", "to": "J-F1-C", "floorId": "F1", "corridorId": "C-F1-MAIN", "baseDistanceMeters": 10, "widthMeters": 3.2, "bidirectional": true },
+      { "id": "E-F1-JC-CTRL", "from": "J-F1-C", "to": "R-F1-CONTROL", "floorId": "F1", "corridorId": "C-F1-MAIN", "baseDistanceMeters": 6, "widthMeters": 3.0, "bidirectional": true },
+      { "id": "E-F1-JC-JE", "from": "J-F1-C", "to": "J-F1-E", "floorId": "F1", "corridorId": "C-F1-MAIN", "baseDistanceMeters": 10, "widthMeters": 3.2, "bidirectional": true },
+      { "id": "E-F1-JE-STOR", "from": "J-F1-E", "to": "R-F1-STORAGE", "floorId": "F1", "corridorId": "C-F1-MAIN", "baseDistanceMeters": 6, "widthMeters": 3.0, "bidirectional": true },
+      { "id": "E-F1-JE-STAIR", "from": "J-F1-E", "to": "R-F1-STAIR-E", "floorId": "F1", "corridorId": "C-F1-MAIN", "baseDistanceMeters": 8, "widthMeters": 3.2, "bidirectional": true },
+
+      { "id": "E-F1-JW-JWN", "from": "J-F1-W", "to": "J-F1-WN", "floorId": "F1", "corridorId": "C-F1-WEST-LINK", "baseDistanceMeters": 4, "widthMeters": 2.6, "bidirectional": true },
+      { "id": "E-F1-JWN-EXITN", "from": "J-F1-WN", "to": "R-F1-EXIT-N", "floorId": "F1", "corridorId": "C-F1-NORTH", "baseDistanceMeters": 3, "widthMeters": 2.6, "bidirectional": true },
+      { "id": "E-F1-JWN-JCN", "from": "J-F1-WN", "to": "J-F1-CN", "floorId": "F1", "corridorId": "C-F1-NORTH", "baseDistanceMeters": 10, "widthMeters": 2.6, "bidirectional": true },
+      { "id": "E-F1-JCN-LAB", "from": "J-F1-CN", "to": "R-F1-LAB", "floorId": "F1", "corridorId": "C-F1-NORTH", "baseDistanceMeters": 3, "widthMeters": 2.6, "bidirectional": true },
+      { "id": "E-F1-JCN-JEN", "from": "J-F1-CN", "to": "J-F1-EN", "floorId": "F1", "corridorId": "C-F1-NORTH", "baseDistanceMeters": 14, "widthMeters": 2.6, "bidirectional": true },
+      { "id": "E-F1-JEN-JE", "from": "J-F1-EN", "to": "J-F1-E", "floorId": "F1", "corridorId": "C-F1-EAST-LINK", "baseDistanceMeters": 5.7, "widthMeters": 2.6, "bidirectional": true },
+      { "id": "E-F1-JEN-STAIR", "from": "J-F1-EN", "to": "R-F1-STAIR-E", "floorId": "F1", "corridorId": "C-F1-EAST-LINK", "baseDistanceMeters": 5.7, "widthMeters": 2.6, "bidirectional": true },
+
+      { "id": "E-STAIR-1-2", "from": "R-F1-STAIR-E", "to": "R-F2-STAIR-E", "floorId": "F1", "corridorId": "STAIR-E", "baseDistanceMeters": 7, "widthMeters": 2.2, "bidirectional": true },
+
+      { "id": "E-F2-STAIR-JE", "from": "R-F2-STAIR-E", "to": "J-F2-E", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 7, "widthMeters": 3.0, "bidirectional": true },
+      { "id": "E-F2-JE-MECH", "from": "J-F2-E", "to": "R-F2-MECH", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 6, "widthMeters": 2.8, "bidirectional": true },
+      { "id": "E-F2-JE-JC", "from": "J-F2-E", "to": "J-F2-C", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 10, "widthMeters": 3.0, "bidirectional": true },
+      { "id": "E-F2-JC-SERVER", "from": "J-F2-C", "to": "R-F2-SERVER", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 6, "widthMeters": 2.8, "bidirectional": true },
+      { "id": "E-F2-JC-OFFICE", "from": "J-F2-C", "to": "R-F2-OFFICE", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 6, "widthMeters": 2.8, "bidirectional": true },
+      { "id": "E-F2-JC-JW", "from": "J-F2-C", "to": "J-F2-W", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 5, "widthMeters": 3.0, "bidirectional": true },
+      { "id": "E-F2-JW-REFUGE", "from": "J-F2-W", "to": "R-F2-REFUGE", "floorId": "F2", "corridorId": "C-F2-MAIN", "baseDistanceMeters": 5, "widthMeters": 3.0, "bidirectional": true }
+    ]
+  }
+}
